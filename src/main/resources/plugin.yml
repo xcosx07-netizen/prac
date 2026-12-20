@@ -1,0 +1,20 @@
+name: ModernPractice
+version: 1.0.0
+main: com.modernpractice.PracticePlugin
+api-version: '1.21'
+author: ALZubair
+
+commands:
+  prac:
+    description: Practice admin and lobby commands
+    usage: /prac <setlobby|setspawn>
+  party:
+    description: Party commands
+    aliases: [p]
+    usage: /party <invite|accept|leave|join|privacy>
+  duel:
+    description: Duel a player
+    usage: /duel <player>
+  leave:
+    description: Leave current match or spectator mode
+    usage: /leave
